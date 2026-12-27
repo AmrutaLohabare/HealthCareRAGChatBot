@@ -1,0 +1,4 @@
+# Live evaluations (these call OpenAI and cost money)
+-r requirements.txt
+deepeval==4.3.7
+requests==2.34.2

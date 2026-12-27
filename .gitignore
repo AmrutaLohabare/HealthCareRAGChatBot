@@ -1,0 +1,30 @@
+# Secrets - never commit
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Vector database - rebuilt by: python ingest.py
+chroma_db/
+
+# Generated reports and tool caches
+.deepeval/
+.promptfoo/
+giskard_report*.html
+vulnerability-report-*.csv
+*.log
+
+# Screen recordings (too large for git)
+*.mp4
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

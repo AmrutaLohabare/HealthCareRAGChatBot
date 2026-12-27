@@ -1,0 +1,54 @@
+name: Live evals (uses OpenAI credits)
+
+# Started by hand: Actions tab -> this workflow -> Run workflow.
+# Needs the repository secret OPENAI_API_KEY. The LANGFUSE_* secrets are optional.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PYTHONUTF8: "1"
+      DEEPEVAL_TELEMETRY_OPT_OUT: "1"
+    steps:
+      - name: Check that OPENAI_API_KEY is set
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::Add OPENAI_API_KEY under Settings > Secrets and variables > Actions"
+            exit 1
+          fi
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-eval.txt
+      # An unset secret arrives as an empty string, which crashes the Langfuse
+      # client, so the variables are only exported when both keys exist.
+      - name: Turn on Langfuse tracing if configured
+        env:
+          PUBLIC_KEY: ${{ secrets.LANGFUSE_PUBLIC_KEY }}
+          SECRET_KEY: ${{ secrets.LANGFUSE_SECRET_KEY }}
+          HOST: ${{ secrets.LANGFUSE_HOST || 'https://cloud.langfuse.com' }}
+        run: |
+          if [ -n "$PUBLIC_KEY" ] && [ -n "$SECRET_KEY" ]; then
+            {
+              echo "LANGFUSE_PUBLIC_KEY=$PUBLIC_KEY"
+              echo "LANGFUSE_SECRET_KEY=$SECRET_KEY"
+              echo "LANGFUSE_HOST=$HOST"
+            } >> "$GITHUB_ENV"
+          fi
+      - name: Build the vector database
+        run: python ingest.py
+      - name: Quality checks (25 questions)
+        run: python test_quality_healthcare.py
+      - name: Hallucination scores (report only)
+        if: ${{ !cancelled() }}
+        run: python test_hallucination.py

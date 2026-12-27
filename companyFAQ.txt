@@ -1,0 +1,55 @@
+# Healthcare Management – Support FAQ
+
+Q: How do I register as a new patient?
+A: You can register through the hospital website or mobile application by selecting "New Patient Registration". Enter your name, date of birth, contact details, address, and other required information. Once submitted, you will receive a patient registration ID.
+
+Q: How can I book a doctor’s appointment?
+A: Log in to your account, navigate to "Appointments", select your preferred department and doctor, choose an available date and time, and confirm your booking. You will receive an appointment confirmation.
+
+Q: How can I reschedule or cancel my appointment?
+A: Go to "My Appointments", select the appointment you want to modify, and choose "Reschedule" or "Cancel". Follow the instructions to complete your request. Cancellation policies may vary depending on the appointment type.
+
+Q: How can I access my medical records?
+A: Log in to your patient account and navigate to "Medical Records". You can view your consultation history, diagnoses, prescriptions, laboratory reports, and other available medical documents.
+
+Q: How can I download my laboratory test reports?
+A: Navigate to "Reports" in your patient dashboard. Select the required test and click "Download Report" to save it as a PDF. Reports are available once they have been reviewed and published by the authorized laboratory team.
+
+Q: How do I get a prescription refill?
+A: Go to "Prescriptions" in your patient account and check whether your medication is eligible for a refill. Submit a refill request if available. Some medications require a fresh consultation or doctor's approval.
+
+Q: What should I do if I forget my patient login password?
+A: Click "Forgot Password" on the login page. Enter your registered email address or mobile number and follow the verification instructions to reset your password.
+
+Q: Does the hospital accept health insurance?
+A: Yes, the hospital accepts selected health insurance providers. Insurance coverage, cashless hospitalization, and reimbursement eligibility depend on your insurance policy and the hospital's insurance agreements. Contact the insurance desk for confirmation.
+
+Q: How can I view and pay my hospital bills?
+A: Log in to your account, navigate to "Billing", and select the outstanding invoice. You can view the bill details and pay using the available payment methods, including credit cards, debit cards, UPI, or net banking.
+
+Q: How can I request a copy of my medical records?
+A: Submit a medical records request through the patient portal or contact the hospital's medical records department. Identity verification and appropriate authorization may be required before records are shared.
+
+Q: How can I contact my doctor?
+A: You can contact your doctor through the hospital's appointment desk or an available patient communication service. For non-emergency medical questions, you may also book a follow-up consultation.
+
+Q: Can I update my personal information?
+A: Yes. Log in to your patient account, navigate to "Profile Settings", and update your contact details, address, or other editable information. Certain changes may require identity verification.
+
+Q: How do I know if my appointment is confirmed?
+A: After successfully booking an appointment, you will receive a confirmation notification through your registered mobile number or email. You can also check the appointment status under "My Appointments".
+
+Q: What should I do if I miss my appointment?
+A: Contact the hospital's appointment desk or log in to your patient account to book a new appointment. Any applicable missed-appointment or cancellation policies will be communicated by the hospital.
+
+Q: How is my personal and medical information protected?
+A: Patient information is handled according to applicable privacy and data protection requirements. Access to medical records is restricted to authorized individuals and healthcare professionals.
+
+Q: How can I request a refund for a cancelled appointment?
+A: If you have made an advance payment for an appointment, contact the billing department or submit a refund request through the patient portal. Refund eligibility and processing time depend on the hospital's refund policy.
+
+Q: Does the hospital provide emergency medical services?
+A: Emergency services depend on the hospital's facilities and availability. If you are experiencing a medical emergency, contact your local emergency services or visit the nearest emergency department immediately. In India, dial 112 for emergency assistance.
+
+Q: How can I get help from a hospital support representative?
+A: You can contact the hospital helpdesk through the contact number, email address, or live chat provided on the official hospital website. For medical concerns, request assistance from the appropriate healthcare department.
