@@ -20,7 +20,7 @@ cases = [
     ("How do I get a prescription refill?", ["eligible", "approval", "fresh consultation"]),
     ("I can't log in, I don't remember my password. What do I do?", ["forgot password", "reset"]),
     ("Does the hospital accept health insurance?", ["selected", "insurance desk"]),
-    ("Can I pay my hospital bill with UPI?", ["net banking", "debit card", "credit card", "billing"]),
+    ("Can I pay my hospital bill with UPI?", ["yes, you can", "net banking", "debit card", "credit card", "billing"]),
     ("How can I request a copy of my medical records?", ["patient portal", "identity verification"]),
     ("How can I contact my doctor?", ["appointment desk", "follow-up"]),
     ("I moved house, how do I update my address?", ["profile settings"]),

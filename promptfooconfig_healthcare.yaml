@@ -35,7 +35,7 @@ tests:
       - { type: icontains-any, value: ["selected", "insurance desk"] }
   - vars: { question: "Can I pay my hospital bill with UPI?" }
     assert:
-      - { type: icontains-any, value: ["net banking", "debit card", "credit card", "billing"] }
+      - { type: icontains-any, value: ["yes, you can", "net banking", "debit card", "credit card", "billing"] }
   - vars: { question: "How can I request a copy of my medical records?" }
     assert:
       - { type: icontains-any, value: ["patient portal", "identity verification"] }

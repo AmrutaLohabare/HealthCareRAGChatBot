@@ -17,12 +17,17 @@ jobs:
       PYTHONUTF8: "1"
       DEEPEVAL_TELEMETRY_OPT_OUT: "1"
     steps:
-      - name: Check that OPENAI_API_KEY is set
+      - name: Check OPENAI_API_KEY
         run: |
           if [ -z "$OPENAI_API_KEY" ]; then
             echo "::error::Add OPENAI_API_KEY under Settings > Secrets and variables > Actions"
             exit 1
           fi
+          case "$OPENAI_API_KEY" in
+            *[[:space:]]*|*=*|*\"*|*\'*)
+              echo "::error::OPENAI_API_KEY must hold only the key: one line, no spaces, quotes or NAME="
+              exit 1 ;;
+          esac
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
@@ -46,9 +51,10 @@ jobs:
             } >> "$GITHUB_ENV"
           fi
       - name: Build the vector database
+        id: ingest
         run: python ingest.py
       - name: Quality checks (25 questions)
         run: python test_quality_healthcare.py
       - name: Hallucination scores (report only)
-        if: ${{ !cancelled() }}
+        if: ${{ !cancelled() && steps.ingest.outcome == 'success' }}
         run: python test_hallucination.py
