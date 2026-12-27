@@ -1,7 +1,7 @@
 """
 test_hallucination.py  -  measure hallucination on OUR RAG bot.
 Run:  python test_hallucination.py
-Low score = grounded in the FAQ.  High score = making things up.
+High score (1) = grounded in the FAQ.  Low score (0) = making things up.
 """
 from dotenv import load_dotenv
 load_dotenv()
@@ -27,6 +27,6 @@ for q in questions:
     metric.measure(case)
     print("Q:", q)
     print("A:", answer)
-    print("Hallucination score:", round(metric.score, 2), "(lower is better)")
+    print("Hallucination score:", round(metric.score, 2), "(higher is better)")
     print("Reason:", metric.reason)
     print("-" * 60)
